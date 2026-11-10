@@ -12,8 +12,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -30,8 +29,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -46,7 +44,6 @@
     "marca": "",
     "linea": "",
     "precio": 35000,
-    "precioOferta": 30000, 
     "variantes": [
       {
         "talle": "Unico"
@@ -64,7 +61,6 @@
     "marca": "",
     "linea": "",
     "precio": 35000,
-    "precioOferta": 30000, 
     "variantes": [
       {
         "talle": "Unico"
@@ -118,8 +114,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -136,8 +131,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -154,8 +148,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -172,8 +165,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -207,8 +199,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -225,8 +216,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },
@@ -243,8 +233,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -262,8 +251,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },
@@ -280,8 +268,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -298,8 +285,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },
@@ -316,8 +302,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },
@@ -335,8 +320,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },
@@ -388,8 +372,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },
@@ -423,8 +406,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 35000,
-        "precioOferta": 30000
+        "precio": 35000
       }
     ]
   },
@@ -458,8 +440,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },
@@ -476,8 +457,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },
@@ -494,8 +474,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },
@@ -512,8 +491,7 @@
     "variantes": [
       {
         "talle": "Unico",
-        "precio": 40000,
-        "precioOferta": 32000
+        "precio": 40000
       }
     ]
   },

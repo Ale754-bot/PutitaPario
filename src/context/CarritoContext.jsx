@@ -10,8 +10,7 @@ export const CarritoProvider = ({ children }) => {
   const total = subtotal;
 
   const agregarItem = (producto, cantidad = 1) => {
-    // Tomamos el precio real original del producto
-    const precioBaseOriginal = producto.precio || producto.precioBase || producto.precioOriginal || 0;
+    const precioUnitario = producto.precio ?? producto.precioBase ?? producto.precioOriginal ?? 0;
 
     setItems(prevItems => {
       const itemExistente = prevItems.find(
@@ -26,11 +25,11 @@ export const CarritoProvider = ({ children }) => {
         );
       } else {
         return [
-          ...prevItems, 
-          { 
-            ...producto, 
-            cantidad, 
-            precio: precioBaseOriginal // Guardamos el precio real sin descuentos
+          ...prevItems,
+          {
+            ...producto,
+            cantidad,
+            precio: precioUnitario,
           }
         ];
       }
@@ -78,15 +77,15 @@ export const CarritoProvider = ({ children }) => {
   };
 
   return (
-    <CarritoContext.Provider 
-      value={{ 
-        items, 
+    <CarritoContext.Provider
+      value={{
+        items,
         subtotal,
         total,
-        agregarItem, 
-        eliminarProducto, 
-        calcularTotal, 
-        generarMensajeWhatsapp 
+        agregarItem,
+        eliminarProducto,
+        calcularTotal,
+        generarMensajeWhatsapp
       }}
     >
       {children}

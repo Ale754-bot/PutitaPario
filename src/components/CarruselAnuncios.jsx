@@ -9,12 +9,12 @@ const banners = [
   {
     titulo: "",
     imagen: "/BANNERARNESES.png",
-    link: "/productos?categoria=Arneses",
+    link: "/productos",
   },
   {
     titulo: "",
     imagen: "/BANNERDISFRACES.png",
-    link: "/productos?categoria=Disfraces",
+    link: "/productos",
   },
 ];
 

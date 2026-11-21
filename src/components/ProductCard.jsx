@@ -71,15 +71,15 @@ const ProductCard = ({ producto, index }) => {
 
   const mostrarPrecioSiempre = categoriasPrecioVisible.includes(categoria);
 
-  // --- OBTENCIÓN DEL PRECIO (Prioriza precioOferta si existe, sino usa precio normal) ---
+  // --- PRECIO ORIGINAL Y 20% OFF ---
   const precioCrudo = mostrarPrecioSiempre
     ? precio ?? varianteSeleccionada?.precio ?? precioOriginal ?? 0
     : varianteSeleccionada?.precio ?? precio ?? precioOriginal ?? 0;
 
-  // Verificamos si la variante seleccionada o el producto general tiene precio de oferta
-  const precioOfertaCrudo = varianteSeleccionada?.precioOferta ?? producto.precioOferta;
-  const precioBase = precioOfertaCrudo ?? precioCrudo;
-  const precioOriginalTachado = precioOfertaCrudo ? precioCrudo : null;
+  const precioOfertaManual = varianteSeleccionada?.precioOferta ?? producto.precioOferta;
+  const precioFinal =
+    precioOfertaManual ?? (precioCrudo > 0 ? Math.round(precioCrudo * 0.80) : 0);
+  const tieneDescuento = precioCrudo > 0 && precioFinal < precioCrudo;
 
   const imagenFinal =
     varianteSeleccionada?.imagen || imagen || imagenUrl || "/images/placeholder.png";
@@ -107,7 +107,8 @@ const ProductCard = ({ producto, index }) => {
       talle: talleSeleccionado || varianteSeleccionada?.talle || null,
       variante: varianteSeleccionada?.talle || varianteSeleccionada?.tamaño || varianteSeleccionada?.color || null,
       color: varianteSeleccionada?.color || null,
-      precio: precioBase, 
+      precio: precioFinal,
+      precioOriginal: precioCrudo,
       imagen: varianteSeleccionada?.imagen || imagenFinal,
     };
 
@@ -197,6 +198,13 @@ const ProductCard = ({ producto, index }) => {
           </span>
         )}
 
+        {/* ETIQUETA 20% OFF */}
+        {!proximamente && stock && tieneDescuento && (
+          <span className="absolute bottom-3 left-3 z-10 rounded-full bg-red-600 px-2.5 py-1 text-[10px] font-bold text-white shadow-[0_0_14px_rgba(220,38,38,0.8)]">
+            20% OFF
+          </span>
+        )}
+
         {/* SIN STOCK */}
         {!proximamente && !stock && (
           <div className="absolute inset-0 z-20 flex items-center justify-center bg-black/60">
@@ -237,15 +245,17 @@ const ProductCard = ({ producto, index }) => {
             {nombre}
           </h2>
 
-          {/* PRECIO (Muestra tachado el original si hay oferta) */}
+          {/* PRECIOS */}
           <div className="flex flex-col items-center justify-center gap-0.5">
-            {precioOriginalTachado && (
-              <span className="text-[10px] font-semibold text-white/35 line-through">
-                ${precioOriginalTachado.toLocaleString("es-AR")}
-              </span>
+            {tieneDescuento && (
+              <div className="flex items-center justify-center gap-2">
+                <span className="text-[10px] font-semibold text-white/35 line-through">
+                  ${precioCrudo.toLocaleString("es-AR")}
+                </span>
+              </div>
             )}
             <span className="text-[16px] font-black tracking-tight text-red-600">
-              ${precioBase.toLocaleString("es-AR")}
+              ${precioFinal.toLocaleString("es-AR")}
             </span>
           </div>
         </div>

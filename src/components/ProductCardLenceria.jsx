@@ -36,12 +36,8 @@ const ProductCardLenceria = ({ producto, index }) => {
     }
   }, [variantes, tieneVariantes]);
 
-  // --- PRECIO ORIGINAL Y 20% OFF ---
-  const precioOriginalVariante = variantePorColor?.precio ?? precioBaseProp ?? 0;
-  const precioTachado = precioOriginalVariante;
-  const precioFinal =
-    precioOriginalVariante > 0 ? Math.round(precioOriginalVariante * 0.80) : 0;
-  const tieneDescuento = precioOriginalVariante > 0 && precioFinal < precioTachado;
+  // Precio base real del producto
+  const precioBase = variantePorColor?.precio ?? precioBaseProp ?? 0;
 
   const imagenFinal =
     variantePorColor?.imagen || imagen || imagenUrl || "/images/placeholder.png";
@@ -61,7 +57,7 @@ const ProductCardLenceria = ({ producto, index }) => {
 
     const mensaje = `Hola 👋, quiero consultar por talles disponibles del producto: ${nombre}${
       colorSeleccionado ? ` (${colorSeleccionado})` : ""
-    }. Precio${tieneDescuento ? " (20% OFF)" : ""}: $${precioFinal.toLocaleString("es-AR")}`;
+    }. Precio: $${precioBase.toLocaleString("es-AR")}`;
 
     const url = `https://wa.me/${numeroDuena}?text=${encodeURIComponent(mensaje)}`;
     window.open(url, "_blank");
@@ -139,13 +135,6 @@ const ProductCardLenceria = ({ producto, index }) => {
           </div>
         )}
 
-        {/* ETIQUETA 20% OFF */}
-        {stock && tieneDescuento && (
-          <span className="absolute bottom-3 left-3 z-10 rounded-full bg-red-600 px-2.5 py-1 text-[10px] font-bold text-white shadow-[0_0_14px_rgba(220,38,38,0.8)]">
-            20% OFF
-          </span>
-        )}
-
         {/* Botón flotante WhatsApp */}
         <button
           onClick={handleWhatsApp}
@@ -177,16 +166,8 @@ const ProductCardLenceria = ({ producto, index }) => {
           </h2>
 
           <div className="flex flex-col items-center justify-center gap-0.5">
-            {tieneDescuento && (
-              <div className="flex items-center justify-center gap-2">
-                <span className="text-[10px] font-semibold text-white/35 line-through">
-                  ${precioTachado.toLocaleString("es-AR")}
-                </span>
-              </div>
-            )}
-
             <span className="text-[16px] font-black tracking-tight text-red-600">
-              ${precioFinal.toLocaleString("es-AR")}
+              ${precioBase.toLocaleString("es-AR")}
             </span>
           </div>
         </div>

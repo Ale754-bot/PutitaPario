@@ -9,7 +9,6 @@ import PageTransition from "../components/PageTransition";
 import { motion } from "framer-motion";
 import { useCarrito } from "../context/CarritoContext";
 import TrustBanner from "../components/TrustBanner";
-import BannerPerfumesHombre from '../components/BannerPerfumesHombre';
 
 const sectionAnimation = {
   hidden: {
@@ -66,8 +65,6 @@ const Home = () => {
           <HomeSection className="mb-10">
             <TrustBanner />
           </HomeSection>
-
-          <BannerPerfumesHombre />
 
 
           {/* 🖼️ LOCAL */}

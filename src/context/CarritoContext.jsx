@@ -10,7 +10,7 @@ export const CarritoProvider = ({ children }) => {
   const total = subtotal;
 
   const agregarItem = (producto, cantidad = 1) => {
-    const precioUnitario = producto.precio ?? producto.precioBase ?? producto.precioOriginal ?? 0;
+    const precioBaseOriginal = producto.precio || producto.precioBase || producto.precioOriginal || 0;
 
     setItems(prevItems => {
       const itemExistente = prevItems.find(
@@ -29,7 +29,7 @@ export const CarritoProvider = ({ children }) => {
           {
             ...producto,
             cantidad,
-            precio: precioUnitario,
+            precio: precioBaseOriginal
           }
         ];
       }

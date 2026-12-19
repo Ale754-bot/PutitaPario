@@ -445,7 +445,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 13500
+        "precio": 14000
       }
     ]
   },
@@ -461,7 +461,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 13500
+        "precio": 14000
       }
     ]
   },
@@ -477,7 +477,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 13500
+        "precio": 14000
       }
     ]
   },
@@ -493,7 +493,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 13500
+        "precio": 14000
       }
     ]
   },
@@ -509,7 +509,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 13500
+        "precio": 14000
       }
     ]
   },
@@ -525,7 +525,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 13500
+        "precio": 14000
       }
     ]
   },
@@ -541,7 +541,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 13500
+        "precio": 14000
       }
     ]
   },
@@ -558,7 +558,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 12800
+        "precio": 14000
       }
     ]
   },
@@ -575,7 +575,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 12800
+        "precio": 14000
       }
     ]
   },
@@ -592,7 +592,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 12800
+        "precio": 14000
       }
     ]
   },
@@ -609,7 +609,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 12800
+        "precio": 14000
       }
     ]
   },
@@ -626,7 +626,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 12800
+        "precio": 14000
       }
     ]
   },
@@ -643,7 +643,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 12800
+        "precio": 14000
       }
     ]
   },
@@ -659,7 +659,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 10500
+        "precio": 14000
       }
     ]
   },
@@ -675,7 +675,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 10500
+        "precio": 14000
       }
     ]
   },
@@ -760,7 +760,7 @@
     "variantes": [
       {
         "tamaño": "75ml",
-        "precio": 16000
+        "precio": 18000
       }
     ]
   },
@@ -777,7 +777,7 @@
     "variantes": [
       {
         "tamaño": "100ml",
-        "precio": 8000
+        "precio": 15000
       }
     ]
   },
@@ -886,7 +886,7 @@
       
       {
         "tamaño": "15ml",
-        "precio": 7500,
+        "precio": 8000,
         "imagen": "/images/Geles/a-chocolate2.webp"
       }
     ]
@@ -905,7 +905,7 @@
      
       {
         "tamaño": "15ml",
-        "precio": 7500,
+        "precio": 8000,
         "imagen": "/images/Geles/a-banana2.webp"
       }
     ]
@@ -924,7 +924,7 @@
       
       {
         "tamaño": "15ml",
-        "precio": 7500,
+        "precio": 8000,
         "imagen": "/images/Geles/a-champagne2.webp"
       }
     ]
@@ -943,7 +943,7 @@
       
       {
         "tamaño": "15ml",
-        "precio": 7500,
+        "precio": 8000,
         "imagen": "/images/Geles/a-dulcedeleche2.webp"
       }
     ]
@@ -962,7 +962,7 @@
      
       {
         "tamaño": "15ml",
-        "precio": 7500,
+        "precio": 8000,
         "imagen": "/images/Geles/a-frutilla2.webp"
       }
     ]
@@ -981,7 +981,7 @@
       
       {
         "tamaño": "15ml",
-        "precio": 7500,
+        "precio": 8000,
         "imagen": "/images/Geles/a-frutos2.webp"
       }
     ]
@@ -1000,7 +1000,7 @@
       
       {
         "tamaño": "15ml",
-        "precio": 7500,
+        "precio": 8000,
         "imagen": "/images/Geles/a-menta2.webp"
       }
     ]
@@ -1018,7 +1018,7 @@
     "variantes": [
       {
         "tamaño": "15ml",
-        "precio": 7500
+        "precio": 8000
       }
     ]
   },
@@ -1085,13 +1085,13 @@
   "imagen": "/diablo.jpg",
   "categoria": "Geles, Aceites & Cremas",
   "subcategoria": "Aceites y cremas para masajes",
-  "stock": false,
+  "stock": true,
   "marca": "",
   "linea": "",
   "variantes": [
     {
       "tamaño": "500g",
-      "precio": 28000
+      "precio": 25000
     }
   ]
 },
@@ -1177,7 +1177,7 @@
     "variantes": [
       {
         "tamaño": "60ml",
-        "precio": 6500
+        "precio": 8000
       }
     ]
   },
@@ -1194,7 +1194,7 @@
     "variantes": [
       {
         "tamaño": "60ml",
-        "precio": 6500
+        "precio": 8000
       }
     ]
   },
@@ -1211,7 +1211,7 @@
     "variantes": [
       {
         "tamaño": "60ml",
-        "precio": 6500
+        "precio": 8000
       }
     ]
   },
@@ -1228,7 +1228,7 @@
     "variantes": [
       {
         "tamaño": "60ml",
-        "precio": 6500
+        "precio": 8000
       }
     ]
   },
@@ -1245,7 +1245,7 @@
     "variantes": [
       {
         "tamaño": "60ml",
-        "precio": 6500
+        "precio": 8000
       }
     ]
   },
@@ -1262,7 +1262,7 @@
     "variantes": [
       {
         "tamaño": "60ml",
-        "precio": 6500
+        "precio": 8000
       }
     ]
   },
@@ -1350,7 +1350,7 @@
     "variantes": [
       {
         "tamaño": "125ml",
-        "precio": 16000
+        "precio": 18000
       }
     ]
   },

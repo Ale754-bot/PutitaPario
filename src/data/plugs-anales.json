@@ -279,7 +279,7 @@
     "imagen": "/images/plugs/zorroriginal.webp",
     "categoria": "Plugs",
     "subcategoria": "",
-    "stock": false,
+    "stock": true,
     "marca": "",
     "linea": "",
     "variantes": [

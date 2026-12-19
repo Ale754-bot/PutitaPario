@@ -74,7 +74,7 @@
     "imagen": "/images/disfraces/diablita.webp",
     "categoria": "Disfraces",
     "subcategoria": "",
-    "stock": true,
+    "stock": false,
     "marca": "",
     "linea": "",
     "variantes": [
@@ -91,7 +91,7 @@
     "imagen": "/images/disfraces/enfermerita.webp",
     "categoria": "Disfraces",
     "subcategoria": "",
-    "stock": true,
+    "stock": false,
     "marca": "",
     "linea": "",
     "variantes": [
@@ -210,7 +210,7 @@
     "imagen": "/images/disfraces/secretaria 2.webp",
     "categoria": "Disfraces",
     "subcategoria": "",
-    "stock": true,
+    "stock": false,
     "marca": "",
     "linea": "",
     "variantes": [
@@ -262,7 +262,7 @@
     "imagen": "/images/disfraces/policia2.webp",
     "categoria": "Disfraces",
     "subcategoria": "",
-    "stock": true,
+    "stock": false,
     "marca": "",
     "linea": "",
     "variantes": [
@@ -313,8 +313,7 @@
     "imagen": "/images/disfraces/blancanieves.webp",
     "categoria": "Disfraces",
     "subcategoria": "",
-    "stock": true,
-    "reingreso": true,
+    "stock": false,
     "marca": "",
     "linea": "",
     "variantes": [
@@ -331,7 +330,7 @@
     "imagen": "/images/disfraces/monja.webp",
     "categoria": "Disfraces",
     "subcategoria": "",
-    "stock": true,
+    "stock": false,
     "marca": "",
     "linea": "",
     "variantes": [
@@ -434,7 +433,7 @@
     "imagen": "/images/disfraces/reinacorazones.webp",
     "categoria": "Disfraces",
     "subcategoria": "",
-    "stock": true,
+    "stock": false,
     "marca": "",
     "linea": "",
     "variantes": [
@@ -468,7 +467,7 @@
     "imagen": "/images/disfraces/caperucitapremium.webp",
     "categoria": "Disfraces",
     "subcategoria": "",
-    "stock": true,
+    "stock": false,
     "marca": "",
     "linea": "",
     "variantes": [
@@ -485,7 +484,7 @@
     "imagen": "/images/disfraces/minniepremium.webp",
     "categoria": "Disfraces",
     "subcategoria": "",
-    "stock": true,
+    "stock": false,
     "marca": "",
     "linea": "",
     "variantes": [

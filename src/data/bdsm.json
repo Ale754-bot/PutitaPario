@@ -19,7 +19,7 @@
     "stock": true,
     "marca": "",
     "linea": "",
-    "precio": "18000"
+    "precio": "20000"
   },
   {
     "id": 1102,
@@ -41,7 +41,7 @@
     "stock": true,
     "marca": "",
     "linea": "",
-    "precio": "18000"
+    "precio": "20000"
   },
   {
     "id": 1104,
@@ -63,7 +63,7 @@
     "stock": true,
     "marca": "",
     "linea": "",
-    "precio": "18000"
+    "precio": "20000"
   },
   {
     "id": 1106,
@@ -437,7 +437,7 @@
   "stock": true,
   "marca": "",
   "linea": "",
-  "precio": "23000"
+  "precio": "25000"
 },
 {
   "id": 1140,

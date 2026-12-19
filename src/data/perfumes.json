@@ -91,7 +91,7 @@
     "imagen": "/images/perfumes/mujer/m6.webp",
     "categoria": "Perfumes Afrodisíacos y Body Splash",
     "subcategoria": "Mujer",
-    "stock": false,
+    "stock": true,
     "marca": "sexitive",
     "linea": "",
     "variantes": [
